@@ -1,3 +1,7 @@
+
+localStorage.setItem("username", "Dannyboi");
+
+
 const character = {
     image: new Image(),
     x: 10,

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magic The Gathering card info</title>
+  <link rel="stylesheet" href="personal.css">
+</head>
+<body>
+
+  <div class="wireframe-container">
+    <!-- Top Bar with Logo Only -->
+    <header class="navbar">
+      <a>
+        <img src="imgs/Epic MTG Fantasy Emblem.png" alt="MTG Logo" class="nav-logo">
+      </a>
+    </header>
+
+    <!-- Middle Section -->
+    <main class="main-content">
+      <!-- Left Filter Buttons (Populated by JS) -->
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <!-- Center Card Preview with 3D Flip -->
+      <section class="card-display-wrapper">
+        <div class="card-outer-frame">
+          <div class="flip-card" id="mtg-card">
+            <div class="flip-card-inner" id="flip-card-inner">
+              <!-- Card Front and Back created as DOM elements by script.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Description -->
+    <footer class="game-info">
+      <h1>Magic The Gathering</h1>
+      <p>
+        The is a informational page so you know what some of the cards in Magic The Gathering do.
+      </p>
+    </footer>
+  </div>
+
+  <script src="personal.js"></script>
+</body>
+</html>
+
